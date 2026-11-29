@@ -1,4 +1,4 @@
-# IIRM-Net: Intra-and Inter-Relation Modeling Network for Food Segmentation in Multi-Foreground Scenarios
+# IIRM-Net: Intra- and Inter-Relation Modeling Network for Food Segmentation in Multi-Foreground Scenarios
 
 This repository is the official implementation of the paper **"IIRM-Net: Intra- and Inter-Relation Modeling Network for Food Segmentation in Multi-Foreground Scenarios"**. The source code will be made publicly available upon the paper's acceptance.
 
